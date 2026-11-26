@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\android",
+    "\\assets",
+    "\\ios",
+    "\\ios\\Flutter",
+    "\\ios\\Runner",
+    "\\ios\\Runner.xcodeproj",
+    "\\ios\\Runner.xcworkspace",
+    "\\ios\\RunnerTests",
+    "\\lib"
+  ],
+  "SelectedNode": "\\lib\\main.dart",
+  "PreviewInSolutionExplorer": false
+}
