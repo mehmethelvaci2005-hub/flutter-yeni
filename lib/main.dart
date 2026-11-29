@@ -8,8 +8,8 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:geolocator/geolocator.dart';
 
-// SUNUCU ADRESİ (Sunucu yayına alınınca sadece buradaki IP/Port güncellenecek)
-const String baseUrl = 'http://213.142.151.19/api/api';
+// SUNUCU ADRESİ (Güncellendi)
+const String baseUrl = 'http://213.142.151.19/api';
 
 final ValueNotifier<ThemeMode> temaBildiricisi = ValueNotifier(ThemeMode.light);
 
